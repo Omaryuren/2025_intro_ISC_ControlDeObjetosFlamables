@@ -1,0 +1,95 @@
+body {
+    font-family: arial, Arial, Helvetica, sans-serif;
+    background-color: rgba(238, 245, 136, 0.705);
+
+}
+
+.container{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 25px;
+}
+.acciones {
+    margin-left: 20px;
+}
+.item-elemento{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 2px;
+
+}
+
+
+/* pasado por caucho*/
+body {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    background-color: rgb(185, 202, 89); /* Si quieres un fondo más suave, prueba con rgb(220, 240, 250) */
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo del contenedor */
+.container {
+    text-align: center;
+    background-color: white;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.container:hover {
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo para los elementos de acción */
+.acciones {
+    margin-left: 5px;
+    font-size: 18px;
+}
+
+/* Estilo de los items de los elementos */
+.item-elemento {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.item-elemento:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-3px);
+}
+
+/* Mejorar la accesibilidad y legibilidad */
+.item-elemento p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Botones si los hubiera */
+button {
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #00b80f;
+}
